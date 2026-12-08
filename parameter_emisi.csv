@@ -1,0 +1,4 @@
+parameter,nilai,satuan,status,sumber
+faktor_emisi_listrik,0.68025,kg CO2e/kWh,Data sekunder (Indonesia 2024; lifecycle; 680.25 gCO2e/kWh dibagi 1000),Ember (2026) via Our World in Data - Lifecycle carbon intensity of electricity
+emisi_co2_per_kapita_indonesia,2.88,ton CO2/orang/tahun,Data sekunder (2025; emisi teritorial semua sektor),Our World in Data - ourworldindata.org/co2/country/indonesia
+jatah_karbon_kumulatif,600000,kg CO2e (sejak Jan 2025),DUMMY - ditentukan sendiri; perlu dicek ulang karena faktor emisi berubah,Asumsi kelompok; jelaskan dasarnya di laporan

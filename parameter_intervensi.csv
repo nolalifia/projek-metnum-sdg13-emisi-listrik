@@ -1,0 +1,4 @@
+parameter,nilai,satuan,status,sumber
+penghematan_led_pencahayaan,33.6,% dari listrik pencahayaan,Data sekunder (dihitung dari Tabel 7: 6867.18 vs 10342.08 kWh/bulan),Jurnal SIMETRIS Vol 12 No 2 (2021) - Gedung Griya Legita Universitas Pertamina
+porsi_pencahayaan_dari_total,30,% dari total listrik gedung,ASUMSI - ganti jika ada data kampus atau sumber,Asumsi kelompok; jelaskan dasarnya di laporan
+bulan_mulai_intervensi,25,bulan ke-t (Jan 2027),ASUMSI,Asumsi kelompok: intervensi dimulai setelah data 24 bulan
